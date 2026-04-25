@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bea Longevity - Live Longer, Live Better</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Bea Longevity</h1>
+                </div>
+                <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link" onclick="closeMobileMenu()">Home</a></li>
+                    <li><a href="#programs" class="nav-link" onclick="closeMobileMenu()">Programs</a></li>
+                    <li><a href="#trainers" class="nav-link" onclick="closeMobileMenu()">Trainers</a></li>
+                    <li><a href="#contact" class="nav-link" onclick="closeMobileMenu()">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Add Years to Your Life, Life to Your Years</h1>
+            <p>Join our community dedicated to healthy aging and longevity</p>
+            <button class="cta-button" onclick="scrollToSection('programs')">Get Started</button>
+        </div>
+    </header>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <h2>Our Longevity Programs</h2>
+            <div class="program-grid">
+                <div class="program-card">
+                    <h3>Cellular Health</h3>
+                    <p>Optimize your cellular function with evidence-based nutrition and supplement protocols designed by longevity experts.</p>
+                    <div class="program-details">
+                        <span class="duration">12 Weeks</span>
+                        <span class="difficulty">All Levels</span>
+                    </div>
+                    <button class="learn-more" onclick="showProgram('cellular')">Learn More</button>
+                </div>
+
+                <div class="program-card">
+                    <h3>Longevity Fitness</h3>
+                    <p>Build functional strength and cardiovascular resilience with exercises proven to extend healthspan.</p>
+                    <div class="program-details">
+                        <span class="duration">10 Weeks</span>
+                        <span class="difficulty">Beginner to Advanced</span>
+                    </div>
+                    <button class="learn-more" onclick="showProgram('fitness')">Learn More</button>
+                </div>
+
+                <div class="program-card">
+                    <h3>Mind & Longevity</h3>
+                    <p>Enhance cognitive function and mental resilience through meditation, biohacking, and stress management.</p>
+                    <div class="program-details">
+                        <span class="duration">8 Weeks</span>
+                        <span class="difficulty">All Levels</span>
+                    </div>
+                    <button class="learn-more" onclick="showProgram('mind')">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="trainers" id="trainers">
+        <div class="container">
+            <h2>Meet Beatriz Ceballos</h2>
+            <div class="founder-wrapper">
+                <div class="trainer-card founder-card">
+                    <img src="https://via.placeholder.com/300x300?text=Beatriz+Ceballos" alt="Beatriz Ceballos" class="founder-image">
+                    <h3>Beatriz Ceballos</h3>
+                    <p class="specialization">Founder & Longevity Strategist</p>
+                    <p>Passionate about helping people achieve optimal health and longevity through evidence-based science and personalized strategies. Dedicated to creating a community where healthy aging is accessible to everyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="videos" id="videos">
+        <div class="container">
+            <h2>Longevity Education & Insights</h2>
+            <p class="section-subtitle">Learn from experts about healthy aging and longevity science</p>
+            
+            <div class="video-carousel">
+                <button class="carousel-btn prev-btn" onclick="slideVideo(-1)">❮</button>
+                
+                <div class="video-container">
+                    <div class="video-slide active">
+                        <iframe width="100%" height="400" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Longevity Basics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Understanding Longevity Science</h3>
+                        <p>Discover the fundamentals of living a longer, healthier life.</p>
+                    </div>
+                    
+                    <div class="video-slide">
+                        <iframe width="100%" height="400" src="https://www.youtube.com/embed/jNQXAC9IVRw" title="Cellular Health" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Optimizing Cellular Health</h3>
+                        <p>Learn how to support your cells for better longevity.</p>
+                    </div>
+                    
+                    <div class="video-slide">
+                        <iframe width="100%" height="400" src="https://youtu.be/p1QU3kLFPdg?si=K0XF5eMhzCIHbN8R" title="Fitness & Longevity" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Exercise for Longevity</h3>
+                        <p>The role of functional fitness in extending your healthspan.</p>
+                    </div>
+
+                    <div class="video-slide">
+                        <iframe width="100%" height="400" src="https://www.youtube.com/embed/LaLCPy8Ktso" title="Nutrition & Aging" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Nutrition for Healthy Aging</h3>
+                        <p>Evidence-based dietary strategies to support longevity.</p>
+                    </div>
+
+                    <div class="video-slide">
+                        <iframe width="100%" height="400" src="https://www.youtube.com/embed/tYzMGcUty6s" title="Mind & Longevity" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <h3>Mental Health & Longevity</h3>
+                        <p>How stress management and mental wellness impact aging.</p>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn next-btn" onclick="slideVideo(1)">❯</button>
+            </div>
+
+            <div class="carousel-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Member Success Stories</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Bea Longevity helped me reverse my biological age by 5 years. My energy levels are incredible!"</p>
+                    <p class="testimonial-author">- James Morrison, 58</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The experts here truly understand longevity science. My biomarkers have improved dramatically."</p>
+                    <p class="testimonial-author">- Dr. Patricia Chen, 62</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I feel 20 years younger. The cellular health program changed everything for me."</p>
+                    <p class="testimonial-author">- Sarah Thompson, 55</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required aria-label="Full Name">
+                <input type="email" name="email" placeholder="Your Email" required aria-label="Email Address">
+                <textarea name="message" placeholder="Your Message" rows="5" required aria-label="Message"></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <p class="form-notice" style="text-align: center; margin-top: 1.5rem; color: #666; font-size: 0.9rem;">
+                Messages will be sent to: <strong>Beatriz Ceballos</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Bea Longevity. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" title="Facebook">Facebook</a>
+                <a href="#" title="Instagram">Instagram</a>
+                <a href="#" title="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
